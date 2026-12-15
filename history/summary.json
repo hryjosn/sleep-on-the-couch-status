@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 1109,
-    "timeDay": 1101,
-    "timeWeek": 1173,
-    "timeMonth": 1146,
-    "timeYear": 1109,
+    "time": 1115,
+    "timeDay": 1755,
+    "timeWeek": 1298,
+    "timeMonth": 1177,
+    "timeYear": 1115,
     "dailyMinutesDown": {}
   },
   {
@@ -23,16 +23,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/sleep-on-the-couch.lol.ico",
     "slug": "ads-txt",
     "status": "up",
-    "uptime": "99.89%",
+    "uptime": "99.90%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "99.89%",
-    "time": 1107,
-    "timeDay": 1579,
-    "timeWeek": 1122,
-    "timeMonth": 1187,
-    "timeYear": 1107,
+    "uptimeYear": "99.90%",
+    "time": 1112,
+    "timeDay": 1587,
+    "timeWeek": 1222,
+    "timeMonth": 1209,
+    "timeYear": 1112,
     "dailyMinutesDown": {
       "2026-09-11": 149
     }
@@ -48,11 +48,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 773,
-    "timeDay": 1107,
-    "timeWeek": 1036,
-    "timeMonth": 810,
-    "timeYear": 773,
+    "time": 781,
+    "timeDay": 1571,
+    "timeWeek": 1118,
+    "timeMonth": 814,
+    "timeYear": 781,
     "dailyMinutesDown": {}
   }
 ]
