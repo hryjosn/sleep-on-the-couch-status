@@ -13,7 +13,7 @@
     "time": 1117,
     "timeDay": 189,
     "timeWeek": 1156,
-    "timeMonth": 1191,
+    "timeMonth": 1202,
     "timeYear": 1117,
     "dailyMinutesDown": {}
   },
@@ -22,17 +22,17 @@
     "url": "https://sleep-on-the-couch.lol/ads.txt",
     "icon": "https://icons.duckduckgo.com/ip3/sleep-on-the-couch.lol.ico",
     "slug": "ads-txt",
-    "status": "up",
+    "status": "down",
     "uptime": "99.90%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.90%",
-    "time": 1076,
-    "timeDay": 364,
-    "timeWeek": 672,
-    "timeMonth": 1046,
-    "timeYear": 1076,
+    "time": 1067,
+    "timeDay": 218,
+    "timeWeek": 597,
+    "timeMonth": 1003,
+    "timeYear": 1067,
     "dailyMinutesDown": {
       "2026-09-11": 149
     }
@@ -51,7 +51,7 @@
     "time": 781,
     "timeDay": 187,
     "timeWeek": 866,
-    "timeMonth": 879,
+    "timeMonth": 883,
     "timeYear": 781,
     "dailyMinutesDown": {}
   }
